@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="zh-Hant"><head><meta charset="utf-8"><title>CSO-500TW 互動說明書</title>
-<meta name="claude:search" content="CSO-500TW 蒸氣氣炸烤箱的互動式說明書。選一道菜後逐步顯示該按哪個鍵、正確的溫度和時間，並以快轉動畫示範烹調過程；也能自由試按模擬面板，並查詢十種功能的溫度時間、配件層位、20 道預設菜單、80 道網路食譜、舒肥雞胸計算器、清潔除垢步驟與故障排除。畫面是奶油黃底上的黑色烤箱，並有可用關鍵字搜尋全部內容的側邊選單。也可稱為操作手冊、使用教學、烤箱模擬器。">
+<meta name="claude:search" content="CSO-500TW 蒸氣氣炸烤箱的互動式說明書。選一道菜後逐步顯示該按哪個鍵、正確的溫度和時間，並以快轉動畫示範烹調過程；也能自由試按模擬面板，並查詢十種功能的溫度時間、配件層位、20 道預設菜單、20 組一次兩菜、80 道網路食譜、舒肥雞胸計算器、清潔除垢步驟與故障排除。畫面是奶油黃底上的黑色烤箱，並有可用關鍵字搜尋全部內容的側邊選單。也可稱為操作手冊、使用教學、烤箱模擬器。">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon-192.png">
@@ -46,7 +46,7 @@ button,input{font:inherit;color:inherit}button{cursor:pointer;touch-action:manip
 <input id="ss" type="search" placeholder="搜尋，例如：漏水、雞肉" aria-label="搜尋整份說明書" autocomplete="off" enterkeyhint="search">
 <div id="sq"></div><p id="sm" class="note" style="color:#c9c5ba;margin:8px 6px" aria-live="polite"></p><ul id="sr"></ul>
 <div id="sn"><h2>操作</h2><a href="#top">模擬面板</a><a href="#modes-list">十種功能</a><a href="#basics">基本設定</a>
-<h2>食譜</h2><a href="#menus" data-src="原廠菜單">原廠菜單<span>20</span></a><a href="#menus" data-src="網路食譜">網路食譜<span>80</span></a><a href="#sv">舒肥雞胸</a>
+<h2>食譜</h2><a href="#menus" data-src="一次兩菜">一次兩菜<span>20</span></a><a href="#menus" data-src="原廠菜單">原廠菜單<span>20</span></a><a href="#menus" data-src="網路食譜">網路食譜<span>80</span></a><a href="#sv">舒肥雞胸</a>
 <h2>保養</h2><a href="#care">清潔除垢</a><a href="#trouble">故障排除</a>
 <h2>安全</h2><a href="#safe">擺放與使用</a><a href="#allsafe">完整注意事項</a></div>
 <div id="inst" hidden style="margin:20px 6px 0;padding:14px;border:1px solid #63666c;border-radius:12px"><b style="display:block">加到手機主畫面</b><p id="instp" style="margin:4px 0 0;font-size:15px"></p><button id="instb" hidden style="min-height:44px;margin-top:10px;border:0;border-radius:10px;padding:0 16px;font-weight:700;background:#ffd23f;color:#17181a">安裝</button></div></nav><div id="veil"></div>
@@ -113,7 +113,7 @@ header{background:var(--sun)}
 <p class="note">＊蒸氣與強力蒸氣使用烤架時，食物要放在適合的耐熱容器裡。發酵的預設 45 分鐘低於說明書所列的 1 小時下限，請以機器顯示為準。</p></section>
 
 <style>#menus{background:var(--soft)}#q{width:100%;max-width:420px;min-height:46px;padding:8px 14px;border:2px solid var(--ink);border-radius:10px;background:var(--bg);font-size:16px}#mn{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,310px),1fr));gap:0 32px;align-items:start}#mn details{border-top:1px solid var(--line)}#mn summary{cursor:pointer;padding:12px 0;display:grid;grid-template-columns:2.2em 1fr;list-style:none}#mn summary::-webkit-details-marker{display:none}#mn summary b{font-size:18px}#mn summary i{font-style:normal;font-weight:900;font-size:22px;color:var(--hot);grid-row:span 2;line-height:1.3}#mn summary span{font-size:14px;color:var(--sub)}#mn ol{padding-left:1.4em;margin:8px 0}#mn .in{padding:0 0 18px}</style>
-<section id="menus"><h2>100 道食譜，邊查邊做</h2><p>有編號的是原廠菜單：按「菜單」、轉旋鈕選編號，再按「啟動／關閉」。標「網」的是網路食譜，要自己設定功能、溫度和時間。</p>
+<section id="menus"><h2>120 組食譜，邊查邊做</h2><p>有編號的是原廠菜單：按「菜單」、轉旋鈕選編號，再按「啟動／關閉」。標「網」的是網路食譜，標「雙」的是一次出兩菜，兩種都要自己設定功能、溫度和時間。</p><p id="twotip" hidden><b>一次兩菜怎麼放：</b>生肉和海鮮放下層，蔬菜、蛋、飯放中層；氣炸時肉在上層、蔬菜在下面接油，蔬菜要一起烤到全熟。每層只鋪一層、前後留空隙。兩道都放滿時，多加 5–10 分鐘，兩道分開確認熟度。中層的耐熱盤要金屬、陶瓷或耐熱玻璃，深度別碰到上方加熱管。這些組合沒有實測，第一次請多量一次溫度。</p>
 <input id="q" type="search" placeholder="搜尋菜名或食材，例如：雞" aria-label="搜尋菜單"><div class="scroll" id="srcs" style="margin-top:10px"></div><div class="scroll" id="cats"></div><div id="mn"></div>
 <p class="note">兩段式菜單會顯示總時間和第一段溫度，結束後自動跳到第二段。請從觀察窗確認食材狀況再微調；調整只影響目前這一段。作法為重點整理。</p><p class="note">網路食譜多半不是為這台機器寫的，也沒有實測過。第一次請提早 3–5 分鐘看狀況，並用食物溫度計量最厚處：雞肉、絞肉和回熱剩菜 74°C；整塊豬、牛、羊肉和魚 63°C，肉類再靜置 3 分鐘（美國 USDA 建議）。</p></section>
 
@@ -301,7 +301,33 @@ const W=[
 ['肉桂蘋果片','甜點',[['fry',180,12]],0,'蘋果 1 顆、肉桂粉 1 小匙、油 2 小匙',['切薄片，拌油和肉桂粉。','單層鋪放，上面壓烤架避免吹起。','每 4 分鐘翻一次，後段容易焦。'],'v'],
 ['低溫果乾','甜點',[['bake',50,120],['bake',50,120]],0,'蘋果、鳳梨、芒果等水果',['切均勻薄片，擦乾鋪在氣炸籃或烤架。','共 4 小時，換段時翻面。','摸起來不黏手才算乾，完全放涼再密封。'],'h','原文 50°C、4 小時。這台烘焙單段最多 2 小時，所以分兩段。']
 ].map(r=>({n:r[0],cat:r[1],st:r[2],pre:r[3],ing:r[4],how:r[5],src:U[r[6]],adj:r[7]}));
-const ALL=[...R,...W];
+// 一次兩菜：two=[[層,配件,菜名,色]...]，add=第二道幾分鐘時放，mid=換段前要做的事
+Object.assign(U,{y:['愛料理 Jade・蒸焗爐兩菜一湯','https://icook.tw/recipes/398095'],c2:['咖啡老媽・氣炸烤箱一次兩道','https://cafemom.tw/archives/5618'],u2:['May執念與直唸・氣炸烤箱備餐','http://blog.udn.com/maywang1999/164218467'],k2:['kidsplay・烤箱主菜加配菜','https://www.kidsplay.com.tw/cook/855']});
+const BR='#d98e3a',GR='#8fb35a',EG='#f3d36b',WH='#f4efe2',mix='兩道的單獨作法來自下列來源，同時烹調的時間是我配的。';
+const D2=[
+['豆豉蒸排骨','白飯','肉類',[['steam',100,50]],0,[[0,'tray','豆豉排骨',BR],[1,'dish','白飯',WH]],{at:15},'排骨 500g、蠔油 20g、米酒 10g、鹽 3g、玉米澱粉 3g、蛋白 1 個、豆豉 45g','白米 2 杯、水 2 杯多一點',['排骨拌調味料醃 30 分鐘，鋪上炒香的豆豉，裝耐熱深盤。','米洗好泡 30 分鐘，裝寬口耐熱碗，留 ⅓ 膨脹空間。','完成後飯燜 5 分鐘再翻鬆。'],['a','o'],mix],
+['豆豉蒸排骨','茶碗蒸','肉類',[['steam',100,50]],0,[[0,'tray','豆豉排骨',BR],[1,'dish','茶碗蒸',EG]],{at:35},'排骨 500g、蠔油 20g、米酒 10g、玉米澱粉 3g、豆豉 45g','雞蛋 3 顆、高湯 300ml、鹽少許、香菇和蟹肉棒適量',['排骨醃 30 分鐘，裝耐熱深盤。','蛋液過濾，倒入有蓋小碗約八分滿。','茶碗蒸中心還會流動就再蒸 3–5 分鐘。'],['a'],mix],
+['紅燒獅子頭','蒸高麗菜','肉類',[['steam',100,60]],0,[[0,'tray','獅子頭',BR],[1,'basket','高麗菜',GR]],{at:48},'豬絞肉 600g、蛋 1 顆、太白粉 1 大匙、醬油／鹽／白胡椒適量、大白菜墊底','高麗菜 ¼ 顆',['丸子先煎上色，放在白菜上，加醬油和水。','高麗菜切大塊，放氣炸籃。','丸子中心要到 74°C。'],['a','o'],mix],
+['梅干扣肉','白飯','肉類',[['steam',100,60],['steam',100,20]],0,[[0,'tray','梅干扣肉',BR],[1,'dish','白飯',WH]],{at:45},'帶皮五花肉 250g、梅乾菜 80g、薑蔥、醬油 20g、米酒 5g','白米 2 杯、水 2 杯多一點',['五花肉汆燙切片醃 40 分鐘，鋪上炒香的梅乾菜。','米泡 30 分鐘，裝寬口耐熱碗。','放飯時順便看水箱，水少就加滿。'],['a','o'],mix],
+['粉蒸排骨地瓜','蒸茄子','肉類',[['super',120,40]],0,[[0,'tray','粉蒸排骨',BR],[1,'basket','茄子',GR]],{at:28},'排骨 500g、粉蒸粉 100g、米酒 10g、地瓜 300g','茄子 2 條、油少許、蒜蓉醬油',['排骨醃 20 分鐘，地瓜墊底。','茄子切段刷油，紫皮朝上。','茄子蒸軟後淋醬。'],['a','o'],mix],
+['臘味飯','蒸魚片','飯點',[['steam',100,30]],0,[[1,'dish','臘味飯',WH],[0,'tray','魚片',BR]],{at:8},'香米 3 杯、水 3.3 杯、臘腸／肝腸／臘肉各 1','魚片約 450g、薑絲、蔥、米酒少許',['米和水裝寬口耐熱碗，放上臘味，留膨脹空間。','魚片抹鹽和酒，鋪薑絲。','魚要能輕鬆撥開；飯燜 5–10 分鐘。'],['a','c'],mix],
+['清蒸鱸魚','蒸豆腐','海鮮',[['steam',100,20]],0,[[0,'tray','鱸魚',BR],[1,'dish','豆腐',WH]],0,'鱸魚 1 條約 600g、薑片、蔥、鹽、米酒、醬油','嫩豆腐 1 盒、蔥花、醬油',['魚兩面抹鹽和酒，鋪薑蔥。','豆腐瀝水放耐熱盤。','出爐倒掉盤中的水，再淋醬油和蔥花。'],['y'],'原文是兩盤並排放同一層，這台分兩層放。'],
+['酒蒸蛤蠣','茶碗蒸','海鮮',[['steam',100,15]],0,[[0,'tray','蛤蠣',BR],[1,'dish','茶碗蒸',EG]],0,'吐沙蛤蠣 550g、薑片、清酒 3 大匙、水 2 大匙','雞蛋 3 顆、高湯 300ml、鹽少許、香菇和蟹肉棒適量',['蛤蠣放深盤，加薑和酒。','蛋液過濾，倒入有蓋小碗。','沒開的蛤蠣不要吃；茶碗蒸沒凝固再蒸 3 分鐘。'],['o','a'],mix],
+['清蒸鱈魚','蒸玉米筍','海鮮',[['steam',100,15]],0,[[0,'tray','鱈魚',BR],[1,'basket','玉米筍',GR]],0,'鱈魚 1 片約 2.5 公分厚、薑絲、蔥、清酒、鹽','玉米筍 1 盒',['鱈魚抹鹽擦乾，鋪薑蔥淋酒。','玉米筍單層放氣炸籃。','魚片較薄時 10 分鐘就先檢查。'],['o'],mix],
+['清蒸白蝦','綠花椰菜','海鮮',[['steam',100,20]],0,[[1,'basket','花椰菜',GR],[0,'tray','白蝦',BR]],{at:12},'帶殼白蝦 20 隻、米酒少許','綠花椰菜 1 顆，切小朵',['花椰菜先蒸，單層放氣炸籃。','白蝦去腸泥，單層放烤盤。','蝦身全紅、肉不透明才算熟。'],['o','c'],mix],
+['台式雞翅','綜合時蔬','肉類',[['fry',180,20]],0,[[2,'basket','雞翅',BR],[1,'tray','時蔬',GR]],0,'雞翅 10 隻、蒜末 2 大匙、鹽／糖／黑胡椒／醬油各 2 小匙、米酒和甜辣醬各 1 大匙','香菇、蘑菇、馬鈴薯、南瓜適量',['雞翅冷藏醃一晚，單層放氣炸籃。','蔬菜切 1–1.5 公分，加少許鹽和胡椒，鋪在烤盤。','雞油會滴到蔬菜，兩道都要熟透才吃。'],['c2'],'原文用上下火加強風 180°C，這台改用氣炸。'],
+['香料雞腿排','花椰菜','肉類',[['fry',200,15],['grill',180,10]],0,[[2,'basket','雞腿排',BR],[1,'tray','花椰菜',GR]],0,'去骨雞腿排 2–3 片、鹽、胡椒、紅椒粉或義式香料','花椰菜 1 顆，切小朵，鹽和胡椒少許',['雞皮朝上放氣炸籃。','花椰菜鋪烤盤，放在雞腿下面。','雞皮顏色夠深就提早結束，中心要到 74°C。'],['u2'],'花椰菜確認熟透滾燙才取出。',{mid:'先按「啟動／關閉」暫停，取出花椰菜，墊回空烤盤接油，再按一次繼續。'}],
+['檸檬鮭魚','櫛瓜彩椒','海鮮',[['fry',180,15]],0,[[2,'basket','鮭魚',BR],[1,'tray','櫛瓜彩椒',GR]],0,'鮭魚 2 片、米酒、鹽、胡椒、檸檬','櫛瓜 1 條、彩椒 1 顆、橄欖油 1 大匙、鹽少許',['鮭魚抹酒靜置，擦乾放氣炸籃。','櫛瓜切 1 公分，彩椒切塊，拌油鋪烤盤。','薄片鮭魚 10 分鐘就先檢查。'],['l'],'鮭魚作法來自來源，配菜和同時烹調是我配的。'],
+['迷迭香雞腿','玉米','肉類',[['super',180,30]],0,[[0,'tray','雞腿',BR],[1,'dish','玉米',EG]],{at:8},'大雞腿 2 支約 600g、米酒和醬油各 1 大匙、鹽 ¼ 茶匙、迷迭香 1 茶匙','玉米 2 根，切段',['雞腿冷藏醃 2 小時以上。','玉米切段放耐熱盤。','骨頭旁邊不到 74°C 就加 5–10 分鐘。'],['j'],'原文是同盤烤玉米和蔬菜，這裡分成兩層。'],
+['義式肉丸','海鮮焗飯','肉類',[['bake',200,15]],1,[[0,'tray','肉丸',BR],[1,'dish','焗飯',EG]],0,'牛絞肉 350g、豬絞肉 150g、蛋 1 顆、麵包粉 ¼ 杯、牛奶 2 大匙、鹽 ½ 小匙','白飯、熟蝦仁或海鮮、白醬、番茄、乳酪絲適量',['肉丸捏約 4 公分，單層排好。','焗飯的海鮮先燙熟，鋪上乳酪絲。','肉丸中心要到 74°C，焗飯要熱透。'],['v','b'],mix],
+['吐司鹹派','烤根莖蔬菜','飯點',[['bake',220,15]],1,[[0,'tray','根莖蔬菜',GR],[1,'dish','吐司鹹派',EG]],0,'吐司 2 片、蛋 4 顆、牛奶 120ml、高湯粉 1 小匙、火腿 40g、菠菜 50g、起司絲適量','蓮藕 100g、紅蘿蔔 100g、南瓜 120g、橄欖油 3 大匙、鹽 ½ 小匙、羅勒少許',['吐司壓平鋪在抹油的耐熱盤，放火腿、菠菜，倒蛋奶液，撒起司。','蔬菜切 0.5 公分薄片，拌油和調味。','蛋的中心沒凝固就加 5–10 分鐘；表面太深先蓋錫箔紙。'],['k2'],'原文放在同一個烤盤，這台分兩層放。'],
+['冷凍小饅頭','水煮蛋','麵點',[['steam',100,15]],0,[[1,'basket','小饅頭',WH],[0,'tray','雞蛋',EG]],0,'冷凍小饅頭 4–6 顆','冷藏雞蛋 3–4 顆',['饅頭墊烘焙紙放氣炸籃，留空隙。','雞蛋鈍端戳小洞，放烤盤。','雞蛋蒸完泡冰水。'],['o'],'適合早餐。'+mix],
+['冷凍肉包','玉米','麵點',[['steam',100,30]],0,[[1,'basket','肉包',WH],[0,'tray','玉米',EG]],{at:8},'冷凍肉包 4 顆','玉米 2 根，切段',['肉包墊烘焙紙，留空隙。','玉米切段放烤盤。','肉包內餡要到 74°C。'],['o','c'],mix],
+['蒸地瓜','水煮蛋','蔬菜',[['steam',100,45]],0,[[0,'tray','地瓜',BR],[1,'dish','雞蛋',EG]],{at:30},'中型地瓜 3 條','冷藏雞蛋 4 顆',['地瓜刷乾淨放烤盤。','雞蛋鈍端戳小洞，放耐熱盤。','雞蛋蒸完泡冰水。'],['o'],'適合早餐或便當。'+mix],
+['剩菜','剩飯','飯點',[['super',120,25]],0,[[0,'tray','剩菜',BR],[1,'dish','剩飯',WH]],0,'一盤剩菜，鋪薄','白飯 2–3 碗，撥鬆灑少許水',['都用烤箱適用的淺盤。','中途把兩盤攪一下。','中心都要到 74°C。'],['c'],'原文一盤 20 分鐘，兩盤加到 25 分鐘。']
+].map(r=>({n:r[0]+'＋'+r[1],cat:r[2],st:r[3],pre:r[4],two:r[5],add:r[6],ab:[r[0],r[1]],ing:`${r[0]}：${r[7]}。${r[1]}：${r[8]}`,how:r[9],src:U[r[10][0]],src2:r[10][1]&&U[r[10][1]],adj:r[11],...(r[12]||{})}));
+const LV=['下層','中層','上層'],AC={tray:'烤盤',rack:'烤架',basket:'氣炸籃',dish:'烤架上的耐熱盤'},kind=r=>r.no?'原廠菜單':r.two?'一次兩菜':'網路食譜';
+const ALL=[...R,...D2,...W];
 const T=[
 {n:'冷凍貝果',tip:'估計值，非原廠建議。冷凍直接放烤盤；中心還冰就用烘焙再加 2–3 分鐘。',food:'bagel',dual:1,s:[{m:'super',v:{t:170,d:8}},{m:'bake',v:{t:180,d:3}}]},
 {n:'冷凍吐司 2 片',tip:'色澤 4 起跳，下次依喜好調整。',food:'toast',s:[{m:'toast',v:{s:4,n:0,f:1}}]},
@@ -363,7 +389,7 @@ const modesOf=t=>t.s[0].m=='toast'?['toast']:stages(t).map(a=>a[0]);
 const isPre=t=>t.s[0].m=='menu'?!!R[t.s[0].v.no-1].pre:!t.dual&&!!M[t.s[0].m].pre;
 function build(t){
  const o=[],ms=modesOf(t),pre=isPre(t),wet=ms.some(m=>M[m].w),clean=ms[0]=='clean',add=(keys,say,x)=>o.push({keys,say,i:0,f:'',...x});
- add([],clean?'水箱加滿，取出集屑盤和所有配件。':`${wet?'水箱加滿、取出集屑盤':'裝好集屑盤'}。${pre?'食物先放旁邊，預熱好再放。':`食物放${['下','中','上'][M[ms[0]].lv]}層${{tray:'烤盤',rack:'烤架',basket:'氣炸籃'}[M[ms[0]].ac]}。`}`);
+ add([],clean?'水箱加滿，取出集屑盤和所有配件。':`${wet?'水箱加滿、取出集屑盤':'裝好集屑盤'}。${t.two?(pre?'預熱好再放：':'')+t.two.map((l,i)=>`${LV[l[0]]}${AC[l[1]]}放${l[2]}${i&&t.add?`（第 ${t.add.at} 分鐘才放）`:''}`).join('；')+'。':pre?'食物先放旁邊，預熱好再放。':`食物放${['下','中','上'][M[ms[0]].lv]}層${{tray:'烤盤',rack:'烤架',basket:'氣炸籃'}[M[ms[0]].ac]}。`}`);
  if(t.dual)add(['dual'],'按「雙烹飪模式」。');
  t.s.forEach((x,i)=>{const g=M[x.m],v=x.v,D=init(x.m),end=t.dual&&!i?'，按下旋鈕進入第二段。':'。',tail=t.dual&&!i;
   add([x.m],`${t.dual?`第 ${i+1} 段：`:''}按「${g.n}」。`,{i});
@@ -376,8 +402,12 @@ function build(t){
  add(['start'],'按「啟動／關閉」開始。'+(t.dual&&M[ms[0]].pre?'如果先顯示「預熱」，等顯示「準備」再放食物。':''),{i:-1});
  if(pre)add([],'等機器嗶一聲、螢幕顯示「準備」，放入食物關好門。',{i:-1});
  const st=stages(t);if(!st.length)add([],'等吐司烤好，時間由機器決定。',{i:-1,r:0});
- st.forEach((a,j)=>add([],`${M[a[0]].n} ${a[1]}°C，機器會跑 ${dur(a[2])}${st[j+1]?'，再自動跳下一段':''}。${t.sv&&!j?`第 ${t.first} 分鐘起開始量中心溫度。`:''}`,{i:-1,r:j}));
- add([],t.sv?`中心到 ${t.g.c}°C${t.g.h?`、維持 ${t.g.h} 分鐘`:''}才能吃，沒到就繼續蒸。`:clean?'嗶三聲完成。擦乾內部，倒掉水箱和集水盒的水。':t.s[0].m=='menu'&&t.s[0].v.no==20?'嗶三聲完成。戴手套取出，開門時臉離遠一點。':'嗶三聲完成。確認熟透，戴手套取出，開門時臉離遠一點。',{i:-1,fin:1});
+ st.forEach((a,j)=>{if(!j&&t.add){const w=t.two[1],k=t.add.at;add([],`${M[a[0]].n} ${a[1]}°C，先跑 ${k} 分鐘。`,{i:-1,r:0,fr:0,to:k});
+  add(['start'],`第 ${k} 分鐘：按「啟動／關閉」暫停，${LV[w[0]]}${AC[w[1]]}放入${w[2]}，關好門再按一次繼續。`,{i:-1,hold:[a[1],a[2]-k],m:0});
+  o.forEach(z=>z.hide=1);return add([],`兩道一起再跑 ${a[2]-k} 分鐘${st[1]?'，再自動跳下一段':''}。`,{i:-1,r:0,fr:k,to:a[2]})}
+  if(j&&t.mid)add(['start'],t.mid,{i:-1,hold:[a[1],a[2]],m:0});
+  add([],`${M[a[0]].n} ${a[1]}°C，機器會跑 ${dur(a[2])}${st[j+1]?'，再自動跳下一段':''}。${t.sv&&!j?`第 ${t.first} 分鐘起開始量中心溫度。`:''}`,{i:-1,r:j})});
+ add([],t.sv?`中心到 ${t.g.c}°C${t.g.h?`、維持 ${t.g.h} 分鐘`:''}才能吃，沒到就繼續蒸。`:clean?'嗶三聲完成。擦乾內部，倒掉水箱和集水盒的水。':t.s[0].m=='menu'&&t.s[0].v.no==20?'嗶三聲完成。戴手套取出，開門時臉離遠一點。':(t.two?'嗶三聲完成。兩道分開確認熟透':'嗶三聲完成。確認熟透')+'，戴手套取出，開門時臉離遠一點。',{i:-1,fin:1});
  return{o,k:0,p:0}}
 // 烹調步驟用約 6 秒快轉示範，跑完停住等使用者按下一步
 const cook=()=>G&&G.o[G.k].r!=null;
@@ -393,9 +423,10 @@ function unpack(c){if(!c||Date.now()-c.at>12*36e5)return false;if(c.sv){svSet(c.
 const gsay=()=>G.o[G.k].say;
 function glcd(){
  const q=G.o[G.k],st=stages(tour);
+ if(q.hold)return`<small>暫停</small><b>${q.hold[0]}°C</b><b>${fmt(q.hold[1])}</b>`;
  if(q.fin)return'<small>嗶、嗶、嗶</small><b>完成</b>';
  if(q.r!=null){const a=st[q.r];if(!a)return`<small>吐司</small><b>${G.p<1?'烤吐司中':'烤好了'}</b>`;
-  const rest=tour.s[0].m=='menu'?st.slice(q.r+1).reduce((x,y)=>x+y[2],0):0;return`<small>${M[a[0]].n}${st.length>1?` ${q.r+1}/${st.length}`:''}・快轉</small><b>${a[1]}°C</b><b>${fmt(a[2]*(1-G.p)+rest)}</b>`}
+  const rest=tour.s[0].m=='menu'?st.slice(q.r+1).reduce((x,y)=>x+y[2],0):0;return`<small>${M[a[0]].n}${st.length>1?` ${q.r+1}/${st.length}`:''}・快轉</small><b>${a[1]}°C</b><b>${fmt(a[2]-(q.fr||0)-((q.to||a[2])-(q.fr||0))*G.p+rest)}</b>`}
  const p=G.o[G.k],x=tour.s[Math.max(0,p.i)],v=x.v,e=(f,h)=>`<b class="${p.f==f?'ed':''}">${h}</b>`,hd=`<small>${M[x.m].n}${tour.dual?` ${Math.max(0,p.i)+1}/2`:''}</small>`;
  if(x.m=='menu')return hd+e('no',v.no)+`<small>${R[v.no-1].n}</small>`;
  if(x.m=='toast')return hd+e('s','色澤 '+v.s)+e('n',SL[v.n]+' 片')+e('f','解凍 '+(v.f?'❄ 開':'關'));
@@ -425,14 +456,15 @@ function win(){
  const m=active(),g=M[m]||{lv:-1},Y=[172,118,64],on=G?cook()&&G.p<1:S.ph=='run',hot=on||light;
  let x=`<rect width="600" height="240" fill="${hot?'#5b3412':'#24211f'}"/><rect x="40" y="18" width="520" height="190" rx="8" fill="${hot?'#a8621f':'#38332f'}"/>`;
  x+=[90,190,290,390,490].map(a=>`<rect x="${a-34}" y="24" width="68" height="6" rx="3" fill="${on&&['grill','fry','bake','turbo','toast','super'].includes(m)?'#ff7a3c':'#77706a'}"/>`).join('');
- x+=Y.map((y,i)=>`<path d="M40 ${y+8}h16M544 ${y+8}h16" stroke="#cfc8bd" stroke-width="4"/><text x="66" y="${y+4}" fill="${g.lv==i?'#ffd23f':'#cfc8bd'}" font-size="17" font-weight="700">${['下','中','上'][i]}層</text>`).join('');
- if(g.lv>=0){const y=Y[g.lv],tr=`<path d="M120 ${y-4}h14l8 18h316l8-18h14" fill="none" stroke="#e4e6e8" stroke-width="6" stroke-linejoin="round"/>`;
-  const f=tour&&tour.food,b=y+(g.ac=='tray'?10:g.ac=='basket'?2:4);
-  if(!(G?isPre(tour)&&G.k<G.o.findIndex(x=>x.r!=null)-1:S.run&&S.run.heat))x+=[210,300,390].map(cx=>f=='bagel'?cx==300?'':`<ellipse cx="${cx}" cy="${b-15}" rx="42" ry="15" fill="#d98e3a"/><ellipse cx="${cx}" cy="${b-20}" rx="13" ry="4" fill="#8a5116"/>`:f=='toast'?cx==300?'':`<rect x="${cx-40}" y="${b-14}" width="80" height="13" rx="5" fill="#efc27a" stroke="#a5662a" stroke-width="3"/>`:`<path d="M${cx-32} ${b-1}q4-26 32-25t32 25z" fill="#d98e3a"/>`).join('');
-  if(g.ac=='tray')x+=tr;
-  if(g.ac=='rack')x+=`<path d="M56 ${y+8}h488" stroke="#e4e6e8" stroke-width="4"/>`;
-  if(g.ac=='basket')x+=`<path d="M124 ${y-14}h12l6 18h316l6-18h12" fill="none" stroke="#e4e6e8" stroke-width="4" stroke-dasharray="5 3"/><path d="M130 ${y+4}l10 12h320l10-12" fill="none" stroke="#aeb3b8" stroke-width="5"/>`;
-  x+=`<text x="484" y="${y-4}" fill="#ffd23f" font-size="17" font-weight="700">${{tray:'烤盤',rack:'烤架',basket:'氣炸籃'}[g.ac]}</text>`}
+ x+=Y.map((y,i)=>`<path d="M40 ${y+8}h16M544 ${y+8}h16" stroke="#cfc8bd" stroke-width="4"/><text x="66" y="${y+4}" fill="${(G&&tour.two?tour.two.some(l=>l[0]==i):g.lv==i)?'#ffd23f':'#cfc8bd'}" font-size="17" font-weight="700">${['下','中','上'][i]}層</text>`).join('');
+ const two=G&&tour.two,food=!(G?isPre(tour)&&G.k<G.o.findIndex(x=>x.r!=null)-1:S.run&&S.run.heat),f=tour&&tour.food;
+ for(const[n,[lv,ac,name,col]]of(two||(g.lv>=0?[[g.lv,g.ac]]:[])).entries()){const y=Y[lv],b=y+({tray:10,basket:2,dish:3}[ac]||4),show=food&&!(n&&tour.add&&G.o[G.k].hide)&&!(!n?0:tour.mid&&G.o[G.k].r==1);
+  if(show)x+=[210,300,390].map(cx=>f=='bagel'?cx==300?'':`<ellipse cx="${cx}" cy="${b-15}" rx="42" ry="15" fill="#d98e3a"/><ellipse cx="${cx}" cy="${b-20}" rx="13" ry="4" fill="#8a5116"/>`:f=='toast'?cx==300?'':`<rect x="${cx-40}" y="${b-14}" width="80" height="13" rx="5" fill="#efc27a" stroke="#a5662a" stroke-width="3"/>`:`<path d="M${cx-32} ${b-1}q4-${two?22:26} 32-${two?21:25}t32 ${two?21:25}z" fill="${col||'#d98e3a'}"/>`).join('');
+  if(ac=='tray')x+=`<path d="M120 ${y-4}h14l8 18h316l8-18h14" fill="none" stroke="#e4e6e8" stroke-width="6" stroke-linejoin="round"/>`;
+  if(ac=='rack'||ac=='dish')x+=`<path d="M56 ${y+8}h488" stroke="#e4e6e8" stroke-width="4"/>`;
+  if(ac=='dish')x+=`<path d="M160 ${y-10}l10 15h260l10-15" fill="none" stroke="#bcd4ff" stroke-width="4"/>`;
+  if(ac=='basket')x+=`<path d="M124 ${y-14}h12l6 18h316l6-18h12" fill="none" stroke="#e4e6e8" stroke-width="4" stroke-dasharray="5 3"/>${two?'':`<path d="M130 ${y+4}l10 12h320l10-12" fill="none" stroke="#aeb3b8" stroke-width="5"/>`}`;
+  x+=`<text x="478" y="${y-2}" fill="#ffd23f" font-size="${two?15:17}" font-weight="700">${name||AC[ac]}</text>`}
  const out=(S.run?S.run.st.map(a=>a[0]):S.s.some(Boolean)?S.s.filter(Boolean).flatMap(a=>a.m=='menu'?R[a.v.no-1].st.map(b=>b[0]):a.m):tour?modesOf(tour):[]).some(a=>M[a].c);
  x+=out?`<path d="M130 214h340" stroke="#cfc8bd" stroke-width="3" stroke-dasharray="8 7"/><text x="300" y="234" text-anchor="middle" fill="#ffd23f" font-size="15" font-weight="700">集屑盤取出</text>`:`<path d="M130 214h340" stroke="#e4e6e8" stroke-width="7"/><text x="300" y="235" text-anchor="middle" fill="#e4e6e8" font-size="15">集屑盤</text>`;
  if(on&&g.w)x+=[170,260,350,440].map((a,i)=>`<path class="puff" style="animation-delay:${i*.5}s" d="M${a} 100q-14-16 0-30t0-30" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round"/>`).join('');
@@ -447,7 +479,7 @@ function draw(){
  document.querySelectorAll('#oven button').forEach(b=>{b.classList.toggle('next',keys.includes(b.id));b.classList.toggle('on',b.id==c||(b.id=='menu'&&cur()?.m=='menu')||(b.id=='dual'&&(G?tour.dual&&G.k>0:S.dual))||(b.id=='light'&&light))});
  const all=S.run?S.run.st.map(a=>a[0]):S.s.filter(Boolean).flatMap(x=>x.m=='menu'?R[x.v.no-1].st.map(a=>a[0]):x.m);const need=all.length?all:tour?modesOf(tour):[];
  const wet=need.some(m=>M[m].w);
- const p=need.length?[wet?'水箱加滿':'不需加水',wet?'集屑盤取出':'集屑盤裝好',...(M[need[0]].pos?['位置 '+M[need[0]].pos.replaceAll('｜','；')]:need[0]=='clean'?['其他配件全部取出']:[]),...(tour?[tour.tip]:[])]:['烤箱移到櫥櫃外，上方淨空'];
+ const p=need.length?[wet?'水箱加滿':'不需加水',wet?'集屑盤取出':'集屑盤裝好',...(tour?.two?['兩層都放滿時多加 5–10 分鐘']:M[need[0]].pos?['位置 '+M[need[0]].pos.replaceAll('｜','；')]:need[0]=='clean'?['其他配件全部取出']:[]),...(tour?[tour.tip]:[])]:['烤箱移到櫥櫃外，上方淨空'];
  const ph=p.map(x=>`<span>${x}</span>`).join('');if($('prep').innerHTML!=ph)$('prep').innerHTML=ph;
  $('gnav').hidden=$('gs').hidden=!G;$('gwrap').hidden=!(G&&tour.how);
  if(G){$('prev').disabled=!G.k;$('next').textContent=G.o[G.k].fin?'回到第一步':'下一步';
@@ -471,12 +503,13 @@ for(const[id,k]of[['minus',-1],['plus',1]]){let a,b;const stop=()=>{clearTimeout
 const pct=x=>(x-25)/205*100,goTop=()=>$('food').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});
 $('mlist').innerHTML=[...order,'heat'].map(m=>{const g=M[m];return`<div class="m"><div><h3>${g.n}</h3><button class="chip" data-m="${m}">在面板試</button></div><div>${g.t?`<div class="bar"><i style="left:${pct(g.t[1])}%;width:${pct(g.t[2])-pct(g.t[1])}%"></i><u style="left:calc(${pct(g.t[0])}% - 2px)"></u></div><p><b>${g.t[1]}–${g.t[2]}°C</b>，${m=='proof'?'1–10 小時':g.d[1]+'–'+g.d[2]+' 分鐘'}。預設 ${g.t[0]}°C、${g.d[0]} 分鐘，溫度每格 ${g.t[3]}°C。</p>`:m=='menu'?'<p><b>1–20 號</b>，溫度和時間已設好。</p>':'<p><b>固定 230°C</b>，時間由色澤和片數決定。預設色澤 4、3–4 片、不解凍。</p>'}<p>${g.use}</p><p class="note">${g.pos.replaceAll('｜','；')}。${g.w?'水箱加滿、取出集屑盤。':''}${m=='menu'?'要不要預熱看菜單。':m=='heat'?'低速風扇。':(g.pre?'會先預熱，顯示「準備」再放食物。':'不需預熱，先放食物再啟動。')+(g.fan?'高速風扇。':'低速風扇。')}</p></div></div>`}).join('');
 $('mlist').onclick=e=>{const m=e.target.dataset.m;if(m){tour=null;halt();pick(m);goTop()}};
-const recTour=n=>{const w=ALL[n-1];return w.no?{n:w.n,tip:'目標：菜單 '+n+'，'+w.n,how:w.how,s:[{m:'menu',v:{no:n}}]}:{n:w.n,how:w.how,tip:'目標：'+w.n+(w.st[1]?'（兩段）':''),dual:w.st.length>1?1:0,s:w.st.map(a=>({m:a[0],v:{t:a[1],d:a[2]}}))}};
+const recTour=n=>{const w=ALL[n-1];return w.no?{n:w.n,tip:'目標：菜單 '+n+'，'+w.n,how:w.how,s:[{m:'menu',v:{no:n}}]}:{n:w.n,how:w.how,two:w.two,add:w.add,mid:w.mid,tip:'目標：'+w.n+(w.st[1]?'（兩段）':''),dual:w.st.length>1?1:0,s:w.st.map(a=>({m:a[0],v:{t:a[1],d:a[2]}}))}};
 let cat='全部',src='全部';const cats=['全部',...new Set(ALL.map(r=>r.cat))];
-function menus(){const q=$('q').value.trim();const l=ALL.filter(r=>(src=='全部'||(src=='原廠菜單')==!!r.no)&&(cat=='全部'||r.cat==cat)&&(!q||(r.n+r.ing).includes(q)));
- $('srcs').innerHTML=['全部','原廠菜單','網路食譜'].map(c=>`<button class="chip" aria-pressed="${c==src}">${c}</button>`).join('');
+function menus(){const q=$('q').value.trim();const l=ALL.filter(r=>(src=='全部'||kind(r)==src)&&(cat=='全部'||r.cat==cat)&&(!q||(r.n+r.ing).includes(q)));
+ $('srcs').innerHTML=['全部','一次兩菜','原廠菜單','網路食譜'].map(c=>`<button class="chip" aria-pressed="${c==src}">${c}</button>`).join('');
+ $('twotip').hidden=src!='一次兩菜';
  $('cats').innerHTML=cats.map(c=>`<button class="chip" aria-pressed="${c==cat}">${c}</button>`).join('');
- $('mn').innerHTML=l.map(r=>`<details><summary><i>${r.no||'網'}</i><b>${r.n}</b><span>${r.pre?'先預熱；':''}${r.st.map(s=>`${M[s[0]].n} ${s[1]}°C ${dur(s[2])}`).join(' → ')}</span></summary><div class="in"><p><b>${r.no==20?'放入':'食材'}</b>　${r.ing}</p><ol>${r.how.map(h=>`<li>${h}</li>`).join('')}</ol>${r.st.some(s=>M[s[0]].w)?'<p class="note">會用到蒸氣：水箱加滿、取出集屑盤。</p>':''}${r.adj?`<p class="note"><b>調整：</b>${r.adj}</p>`:''}${r.src?`<p class="note">來源：<a style="color:inherit" href="${r.src[1]}">${r.src[0]}</a></p>`:''}<button class="chip" data-no="${ALL.indexOf(r)+1}">照著做</button></div></details>`).join('')||'<p>找不到符合的食譜。</p>'}
+ $('mn').innerHTML=l.map(r=>`<details><summary><i>${r.no||(r.two?'雙':'網')}</i><b>${r.n}</b><span>${r.pre?'先預熱；':''}${r.st.map(s=>`${M[s[0]].n} ${s[1]}°C ${dur(s[2])}`).join(' → ')}${r.add?`；第 ${r.add.at} 分鐘放${r.two[1][2]}`:''}</span></summary><div class="in">${r.two?`<p><b>擺放</b>　${r.two.map(l=>`${LV[l[0]]}${AC[l[1]]}：${l[2]}`).join('；')}</p>`+r.ing.split('。').map(x=>`<p><b>食材</b>　${x}</p>`).join(''):`<p><b>${r.no==20?'放入':'食材'}</b>　${r.ing}</p>`}<ol>${r.how.map(h=>`<li>${h}</li>`).join('')}</ol>${r.st.some(s=>M[s[0]].w)?'<p class="note">會用到蒸氣：水箱加滿、取出集屑盤。</p>':''}${r.adj?`<p class="note"><b>調整：</b>${r.adj}</p>`:''}${r.src?`<p class="note">來源：<a style="color:inherit" href="${r.src[1]}">${r.src[0]}</a>${r.src2?`、<a style="color:inherit" href="${r.src2[1]}">${r.src2[0]}</a>`:''}</p>`:''}<button class="chip" data-no="${ALL.indexOf(r)+1}">照著做</button></div></details>`).join('')||'<p>找不到符合的食譜。</p>'}
 $('q').oninput=menus;$('srcs').onclick=e=>{if(e.target.matches('button')){src=e.target.textContent;menus();spy()}};$('cats').onclick=e=>{if(e.target.matches('button')){cat=e.target.textContent;menus()}};
 $('mn').onclick=e=>{const n=+e.target.dataset.no;if(n){halt();tour=recTour(n);draw();goTop()}};
 const C={v:['雞胸在冷藏室完全解凍，擦乾。厚薄差很多就剖半或拍平。','兩面抹鹽、黑胡椒和少許油，冷藏 30 分鐘到 2 小時。','水箱加滿、取出集屑盤。雞胸單層放烤盤，彼此留空隙，放中層。','按「蒸氣」，設好溫度和時間後啟動。缺水就加水再繼續。','到「開始量」的時間就量第一次，沒到就繼續蒸，每 5–10 分鐘再量。','中心達標後繼續蒸，維持到倒數結束，再量一次確認沒有掉溫。','想要焦香：擦乾表面，上層用上火 230°C，每面約 2 分鐘，全程看著。','靜置 3 分鐘，逆紋切片。'],
@@ -525,13 +558,13 @@ $('open').onclick=()=>nav(true);$('close').onclick=()=>{nav(false);$('open').foc
 addEventListener('keydown',e=>{if(e.key=='Escape'&&document.body.classList.contains('nav')){nav(false);$('open').focus()}});
 $('side').onclick=e=>{const a=e.target.closest('a');if(!a)return;if(a.dataset.src){src=a.dataset.src;cat='全部';$('q').value='';menus()}nav(false)};
 // 全文搜尋：由頁面內容建立索引
-const SY={雞肉:['雞'],牛肉:['牛'],豬肉:['豬','排骨'],海鮮:['魚','蝦','蟹'],包子:['肉包'],饅頭:['肉包'],剩菜:['回熱'],漏水:['水流到','集水盒','滴水'],積水:['集水盒','水流到'],生鏽:['鏽'],鏽斑:['鏽'],一直叫:['警示音'],嗶嗶叫:['警示音'],逼逼聲:['警示音'],很吵:['聲音','風扇'],噪音:['聲音','風扇'],異音:['聲音'],水垢:['除垢'],白垢:['除垢'],檸檬酸:['除垢'],醋:['除垢'],洗:['清潔','洗碗機'],清洗:['清潔','洗碗機'],清理:['清潔'],臭味:['醋味','蒸氣清潔'],異味:['蒸氣清潔'],消毒:['高溫消毒'],奶瓶:['高溫消毒'],加熱:['回熱','貝果'],復熱:['回熱'],微波:['回熱'],剩飯:['回熱'],麵包:['吐司','貝果','司康','餐包','烤餅'],冷凍:['解凍'],退冰:['解凍'],點心:['甜點'],蛋糕:['巴斯克'],炸:['氣炸'],炸雞:['雞塊','雞米花','雞腿排'],薯條:['薯條'],馬鈴薯:['薯條'],魚:['鮭魚','鱸魚','鱈魚'],蝦子:['蝦'],蔬菜:['時蔬','花椰菜','蘆筍'],青菜:['時蔬','花椰菜','蘆筍'],早餐:['吐司','貝果','司康'],減脂:['舒肥','蒸'],低溫:['舒肥'],真空:['真空袋','舒肥'],塑膠袋:['塑膠'],鋁箔:['錫箔','鋁箔'],錫紙:['錫箔','鋁箔'],櫃子:['櫥櫃'],散熱:['風扇','5–10 公分'],冒煙:['警示','焦'],故障:['停止使用','送修'],壞掉:['停止使用','送修'],維修:['保固','送修'],電話:['客服'],燈:['照明'],時間:['時鐘'],幾度:['溫度'],沒水:['加水'],缺水:['加水'],不會紅:['變紅'],層:['中層','下層','上層'],烤網:['烤架']};
+const SY={兩菜:['一次兩菜'],兩道:['一次兩菜'],多菜:['一次兩菜'],一次:['一次兩菜'],晚餐:['一次兩菜'],便當:['一次兩菜'],雞肉:['雞'],牛肉:['牛'],豬肉:['豬','排骨'],海鮮:['魚','蝦','蟹'],包子:['肉包'],饅頭:['肉包'],剩菜:['回熱'],漏水:['水流到','集水盒','滴水'],積水:['集水盒','水流到'],生鏽:['鏽'],鏽斑:['鏽'],一直叫:['警示音'],嗶嗶叫:['警示音'],逼逼聲:['警示音'],很吵:['聲音','風扇'],噪音:['聲音','風扇'],異音:['聲音'],水垢:['除垢'],白垢:['除垢'],檸檬酸:['除垢'],醋:['除垢'],洗:['清潔','洗碗機'],清洗:['清潔','洗碗機'],清理:['清潔'],臭味:['醋味','蒸氣清潔'],異味:['蒸氣清潔'],消毒:['高溫消毒'],奶瓶:['高溫消毒'],加熱:['回熱','貝果'],復熱:['回熱'],微波:['回熱'],剩飯:['回熱'],麵包:['吐司','貝果','司康','餐包','烤餅'],冷凍:['解凍'],退冰:['解凍'],點心:['甜點'],蛋糕:['巴斯克'],炸:['氣炸'],炸雞:['雞塊','雞米花','雞腿排'],薯條:['薯條'],馬鈴薯:['薯條'],魚:['鮭魚','鱸魚','鱈魚'],蝦子:['蝦'],蔬菜:['時蔬','花椰菜','蘆筍'],青菜:['時蔬','花椰菜','蘆筍'],早餐:['吐司','貝果','司康'],減脂:['舒肥','蒸'],低溫:['舒肥'],真空:['真空袋','舒肥'],塑膠袋:['塑膠'],鋁箔:['錫箔','鋁箔'],錫紙:['錫箔','鋁箔'],櫃子:['櫥櫃'],散熱:['風扇','5–10 公分'],冒煙:['警示','焦'],故障:['停止使用','送修'],壞掉:['停止使用','送修'],維修:['保固','送修'],電話:['客服'],燈:['照明'],時間:['時鐘'],幾度:['溫度'],沒水:['加水'],缺水:['加水'],不會紅:['變紅'],層:['中層','下層','上層'],烤網:['烤架']};
 const clean=x=>x.toLowerCase().replace(/蒸汽/g,'蒸氣').replace(/臺/g,'台').replace(/铝/g,'鋁').replace(/(要怎麼|怎麼樣|怎麼|怎樣|如何|為什麼|為何|可以|可不可以|能不能|我想要|我想|我要|想吃|想做|請問|嗎|呢|了|？|\?|，|。|、)/g,' ').trim();
 let IX=null;
 function index(){const o=[],add=(c,t,x,go)=>o.push({c,t,x,go,T:clean(t),X:clean(x)}),tx=e=>e.textContent.replace(/\s+/g,' ').trim(),to=e=>()=>e;
  T.forEach((t,i)=>{if(!t.sv)add('照著做',t.n,modesOf(t).map(m=>M[m].n).join('、')+'。'+(t.tip||''),()=>{$('tours').children[i].click();return $('food')})});
  document.querySelectorAll('#mlist .m').forEach(e=>add('功能',tx(e.querySelector('h3')),tx(e.children[1]),to(e)));
- ALL.forEach((w,i)=>add(w.no?'菜單 '+w.no:'網路食譜',w.n,`${w.cat}。${w.st.map(a=>`${M[a[0]].n} ${a[1]}°C ${dur(a[2])}`).join('，')}。${w.ing}。${w.how.join('')}`,()=>{src='全部';cat='全部';$('q').value='';menus();const d=$('mn').children[i];d.open=true;return d}));
+ ALL.forEach((w,i)=>add(w.no?'菜單 '+w.no:kind(w),w.n,`${w.two?'一次兩菜 兩道菜 ':''}${w.cat}。${w.st.map(a=>`${M[a[0]].n} ${a[1]}°C ${dur(a[2])}`).join('，')}。${w.ing}。${w.how.join('')}`,()=>{src='全部';cat='全部';$('q').value='';menus();const d=$('mn').children[i];d.open=true;return d}));
  const heads=(id,c)=>document.querySelectorAll(`#${id} h3`).forEach(h=>{let e=h.nextElementSibling;const p=[];while(e&&e.tagName!='H3'){p.push(e);e=e.nextElementSibling}const li=p.flatMap(q=>[...q.querySelectorAll('li')]);
   if(li.length)li.forEach(l=>add(c,tx(h),tx(l),to(l)));p.filter(q=>q.tagName=='P').forEach(q=>add(c,tx(h),tx(q),to(q)))});
  heads('basics','基本設定');heads('care','清潔除垢');heads('allsafe','注意事項');heads('sv','舒肥雞胸');
@@ -553,7 +586,7 @@ function paint(){const q=$('ss').value,on=!!clean(q),l=on?look(q):[],ws=clean(q)
  $('sr').innerHTML=l.map((e,i)=>`<li><button data-i="${i}"><i>${e.c}</i><b>${esc(e.t)}</b><small>${mk(e.x)}</small></button></li>`).join('');paint.l=l}
 function openHit(i){const e=paint.l?.[i];if(!e)return;nav(false);$('ss').blur();const x=e.go();document.querySelectorAll('.hit').forEach(y=>y.classList.remove('hit'));
  requestAnimationFrame(()=>{x.scrollIntoView({block:x.offsetHeight>innerHeight*.7||x.id=='food'?'start':'center'});if(x.tagName!='SECTION'&&x.id!='food'){x.classList.add('hit');setTimeout(()=>x.classList.remove('hit'),3500)}})}
-$('sq').innerHTML=['漏水','一直叫','除垢','冷凍','雞肉','麵包','清洗'].map(x=>`<button>${x}</button>`).join('');
+$('sq').innerHTML=['兩菜','漏水','一直叫','除垢','冷凍','雞肉','麵包','清洗'].map(x=>`<button>${x}</button>`).join('');
 $('sq').onclick=e=>{if(e.target.matches('button')){$('ss').value=e.target.textContent;paint()}};
 $('ss').oninput=paint;$('ss').onkeydown=e=>{if(e.key=='Enter'&&!e.isComposing){e.preventDefault();openHit(0)}};
 $('sr').onclick=e=>{const b=e.target.closest('button');if(b)openHit(+b.dataset.i)};
