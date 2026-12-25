@@ -1,5 +1,5 @@
 // 更新內容時把版本號加 1，已安裝的手機就會換成新版
-const V = 'oven-v1', FONT = 'oven-font';
+const V = 'oven-v2', FONT = 'oven-font';
 const FILES = ['./', 'index.html', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png', 'icon-maskable-512.png', 'apple-touch-icon.png'];
 self.addEventListener('install', e => e.waitUntil(caches.open(V).then(c => c.addAll(FILES.map(f => new Request(f, {cache: 'reload'})))).then(() => self.skipWaiting())));
 self.addEventListener('activate', e => e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k.startsWith('oven-') && k !== V && k !== FONT).map(k => caches.delete(k)))).then(() => self.clients.claim())));
